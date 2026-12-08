@@ -62,7 +62,7 @@ if (workbox) {
     },
     {
         "url": "build pwa make html app offline and installable yasin best working re-run this for updates best for html only.pyw",
-        "revision": "bd94a6fd2014172f73a9316945ab2e16"
+        "revision": "4277ac13489f33bde5d696f61d4a48f4"
     },
     {
         "url": "build_apk.bat",
@@ -114,7 +114,7 @@ if (workbox) {
     },
     {
         "url": "sw.js",
-        "revision": "df29efff483fcdc42870d78b2e5b0bce"
+        "revision": "e66b9b9578dd6bcaf7cce128f7b9f4cd"
     },
     {
         "url": "android_project/build.gradle",
@@ -202,7 +202,7 @@ if (workbox) {
     },
     {
         "url": "android_project/app/build/intermediates/assets/release/mergeReleaseAssets/www/index.html",
-        "revision": "ea2dc6bc0923311323fef9a705e7d0d6"
+        "revision": "3e7d996b7ecd8447fb602889da146f04"
     },
     {
         "url": "android_project/app/build/intermediates/assets/release/mergeReleaseAssets/www/LICENSE",
@@ -218,7 +218,7 @@ if (workbox) {
     },
     {
         "url": "android_project/app/build/intermediates/assets/release/mergeReleaseAssets/www/offline.html",
-        "revision": "ad17d01f02bb01615fbc0509f5aee82a"
+        "revision": "31164a96a317e62b08c1509923c97d8b"
     },
     {
         "url": "android_project/app/build/intermediates/assets/release/mergeReleaseAssets/www/pwa-register.js",
@@ -2374,7 +2374,7 @@ if (workbox) {
     },
     {
         "url": "android_project/build/reports/problems/problems-report.html",
-        "revision": "443f158cc2d2e885e2c9cf0de4e314de"
+        "revision": "57d06c7562c598b3f402d5d837d8b000"
     },
     {
         "url": "android_project/gradle/wrapper/gradle-wrapper.jar",
